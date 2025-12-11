@@ -1,5 +1,7 @@
 package Dominio;
 
+import java.util.List;
+
 public class Clientes {
     private String nombre;
     private String apellidos;
@@ -8,6 +10,8 @@ public class Clientes {
     private String localidade;
     private String provincia;
     private String telefono;
+    private String email;
+    private List<Facturas> facturas;
 
     public String getEmail() {
         return email;
@@ -72,6 +76,4 @@ public class Clientes {
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
-
-    private String email;
 }

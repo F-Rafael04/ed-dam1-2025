@@ -1,4 +1,5 @@
 import Dominio.Clientes;
+import Dominio.Facturas;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -7,7 +8,7 @@ public class Main {
 
         Clientes cliente = new Clientes();
 
-        cliente.setNombre();
+        cliente.setNombre("Manolo");
         cliente.setApellidos();
         cliente.setDireccion();
         cliente.setNIF();
@@ -16,6 +17,14 @@ public class Main {
         cliente.setTelefono();
         cliente.setEmail();
 
+        Facturas facturas = new Facturas();
+
+        facturas.setId();
+        facturas.setIdCliente();
+        facturas.setNumFactura();
+        facturas.setFecha();
+        facturas.setConcepto();
+        facturas.setImporte();
 
     }
 }
